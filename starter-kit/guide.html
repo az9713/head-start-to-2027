@@ -17,26 +17,42 @@ textarea{box-sizing:border-box;width:100%;display:block;padding:10px;margin:10px
 <h1>2027 starter kit<br>for AI enthusiasts</h1>
 <p>Turn 41 takeaways into small experiments. Use the prompts in any AI chat, or open the kit in Codex to run numbered workflows and keep a private working log.</p>
 <p><a class="cta" href="https://az9713.github.io/head-start-to-2027/ai-starter-kit-2027.zip" download>Download the starter kit · ZIP</a> <a href="https://az9713.github.io/head-start-to-2027/">Original infographic</a></p>
-<nav><a href="#day1">Day 1</a><a href="#library">41 prompts</a><a href="#tables">Eight tables</a><a href="#brier">Brier score</a><a href="#council">AI council</a><a href="#routine">2027 routine</a></nav></header>
+<nav><a href="#day1">Getting started</a><a href="#library">41 prompts</a><a href="#tables">Eight tables</a><a href="#brier">Brier score</a><a href="#council">AI council</a><a href="#routine">2027 routine</a></nav></header>
 <main>
-<h2 id="day1">Day 1 · January 1, 2027</h2>
-<aside><strong>Start with one article and two minutes.</strong>
-<ol><li>Download the ZIP above. Use <b>Extract All</b> on Windows or double-click it on a Mac. Keep the extracted folder outside public repositories.</li>
-<li>Open <b>guide.html</b>. In any AI chat, paste the prompt from <a href="#p2">card 2</a>. You can also copy prompts directly from this page.</li>
-<li>For Codex shortcuts, <a href="https://developers.openai.com/codex/quickstart/">open Codex</a>, select the extracted <b>AI-Starter-Kit-2027</b> folder containing <code>AGENTS.md</code> and type <code>Day 1</code> in a fresh chat.</li>
-<li>Try <code>Run 2. I want to check the citations in one article. The article is open in my browser.</code> Expect one tiny action and a stopping point. If needed, ask Codex to read <code>AGENTS.md</code> and entry 2 in <code>plays.md</code>.</li>
-<li>After acting, type <code>Log</code> followed by what actually happened. Check for a dated entry in <code>log.md</code>. Ask for <code>Weekly review</code> after seven days.</li></ol>
-<p>The guide and calculator work offline. AI responses need access to an assistant. The web page never writes to your log. Keep your log when replacing the kit with a newer download.</p></aside>
-<aside><strong>Start here · A seven-day experiment</strong>
+<h2 id="day1">Getting started · Choose one option</h2>
+<p>If you already pasted a prompt into Codex or another assistant, you’re using Option A. Continue that conversation. Skip Option B unless you want to set up a separate notebook later.</p>
+<aside>
+<h3>Option A — Copy one prompt into any AI chat</h3>
+<ol>
+<li>Open the <a href="#library">prompt library</a> below. You can use it directly in this browser.</li>
+<li>Choose a card, such as <a href="#p1">01 · Build a record of shipping</a>, and select <b>Copy prompt</b>.</li>
+<li>Paste the prompt into your AI chat and send it by itself. <b>Do not add <code>Day 1</code> or send it afterward.</b></li>
+<li>Answer the assistant’s questions and try the suggested action. You’re done. Repeat with any other card whenever you like.</li>
+</ol>
+</aside>
+<aside>
+<h3>Option B — Set up a Codex project with a working journal</h3>
+<ol>
+<li>If you already extracted the kit, go to step 2. Otherwise <a href="https://az9713.github.io/head-start-to-2027/ai-starter-kit-2027.zip">download the ZIP</a>. Choose <b>Extract All</b> on Windows or double-click the ZIP on macOS. Keep the folder outside public repositories.</li>
+<li>In <a href="https://developers.openai.com/codex/quickstart/">Codex</a>, open the <b>AI-Starter-Kit-2027</b> folder that contains <b>AGENTS.md</b>, <b>plays.md</b> and <b>log.md</b>. CLI users can run <code>codex</code> from that folder.</li>
+<li>Start a <b>new chat in that project</b>. Send only <code>Day 1</code> as your first message. Skip the copy-and-paste step from Option A.</li>
+<li>Codex will ask what you want to achieve and who it helps. Answer, review the proposed first action and decide whether to save the goal in <b>log.md</b>.</li>
+<li>Once setup is complete, send <code>Run 1</code> in a separate message to use the first prompt. Codex reads it from <b>plays.md</b>. If needed, ask it to read <b>AGENTS.md</b> and run entry 1 from <b>plays.md</b>.</li>
+<li>After taking action, send <code>Log</code> followed by what you actually did. Check <b>log.md</b> for a dated entry. Try <code>Morning</code> tomorrow and <code>Weekly review</code> after seven days.</li>
+</ol>
+</aside>
+<p>The guide and calculator work offline. AI responses need access to an assistant. The web page never writes to your log. Keep your log when replacing the kit with a newer download.</p>
+<aside><strong>Optional seven-day experiment</strong>
+<p>With Option A, copy the matching card for each number. With Option B, send the numbered commands in your project.</p>
 <p>Build a tiny tool that turns a source-heavy article into a list of claims and citations. Predict how long a manual check will take. Time both methods on the same material and inspect every citation. Keep the tool only if it saves review time without introducing unsupported claims.</p>
 <p><b>Day 1</b> · Run 5 with a sample article and a description of where manual review stalls. <b>Days 2–3</b> · Run 40 on one article, then 41 to check the output. <b>Days 4–6</b> · Run 31 to invite a reader and 26 to understand how they use it. <b>Day 7</b> · Run 38 and decide whether to keep, change or retire it.</p>
-<details><summary>Use the private notebook</summary>
+<details><summary>Option B · Use the private notebook</summary>
 <p>Open the accompanying <code>AI-Starter-Kit-2027</code> folder as a project in the desktop app. Ask <code>Run 2. My goal is to ship a citation checker.</code> The project instructions in AGENTS.md point Codex to plays.md. You can also paste any card directly into a different project. For code changes, work in the target repository.</p>
 <p><b>Phone</b> · In the desktop connection settings, set up control of this computer and complete pairing. In the ChatGPT mobile app, choose Codex or Remote, the connected laptop and this project. Keep the laptop awake and online. Availability depends on your account and device. If unavailable, paste a prompt into an ordinary chat and bring the result back to this project.</p>
 <p><b>Desktop</b> · Give Codex a file, screenshot or relevant notes. Where connected and authorized, ask it to use a specific calendar, email thread or repository. Limit the request to the material needed. For private work, keep the notebook outside public repositories.</p>
 <p><b>CLI</b> · From the notebook directory, start <code>codex</code> and type <code>Morning</code>. For a read-only report, use <code>codex exec --skip-git-repo-check --sandbox read-only "Read AGENTS.md and log.md. Weekly review."</code> In a software repository, use <code>codex review --uncommitted</code> to review local changes.</p>
 </details>
-<details><summary>Daily rhythm and optional schedules</summary>
+<details><summary>Option B · Daily rhythm and optional schedules</summary>
 <p><b>Morning</b> · Ask for one two-minute start and one completion test. <b>After work</b> · Record evidence with <code>Log …</code>. Example only — <code>Log I predicted 20 minutes. Manual review took 17, assisted review took 11, and I caught two unsupported claims. Next test is a second article.</code></p>
 <p><b>Friday</b> · Ask for <code>Weekly review</code>. Compare quality and effort. Count only completed tests. For a scheduled review, create a project task in this folder with the prompt <code>Read AGENTS.md and log.md. Weekly review. Report only.</code> Keep the desktop app running and the folder available. Use one host to avoid duplicate logs.</p>
 <p><b>Monthly</b> · Use 24 to check forecasts, 17 to audit recurring costs, and 38 to make a keep-or-stop decision. <b>Quarterly</b> · Use 35 and 39 to choose the next skill and experiment.</p>
